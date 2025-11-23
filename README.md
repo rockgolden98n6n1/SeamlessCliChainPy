@@ -1,0 +1,2 @@
+# SeamlessCliChainPy
+Python script
